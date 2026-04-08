@@ -24,10 +24,7 @@ render in this style like this:
                              (lowres-x 200)
                              (lowres-y 100)
                              (highres-x 1200)
-                             (highres-y 600))
-
-....
-)
+                             (highres-y 600)))
 ```
 
 Just a thought for future consideration.
