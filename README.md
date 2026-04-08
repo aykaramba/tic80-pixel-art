@@ -7,7 +7,9 @@
    | |  | | |__| (_) | |_| | |  __/| |>  <  __/ |  / ___ \| |  | |_ 
    |_| |___\____\___/ \___/  |_|   |_/_/\_\___|_| /_/   \_\_|   \__|
  ```
+<p align="center">
 <img width="852" height="436" alt="screenshot" src="https://github.com/user-attachments/assets/087a7cc9-7a00-4efe-8e96-d18fe0bd0d05" />
+</p>
 
 This is a test to see how we can render low resolution TIC80 fantasy computer style
 graphics at a larger resolution without applying anti-aliasing. The technique is 
