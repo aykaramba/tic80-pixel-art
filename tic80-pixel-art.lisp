@@ -52,8 +52,8 @@ INSTRUCTIONS:
 ;; change these resolutions to whatever you want.
 (defparameter *logical-w* 200) ;; <-- low res texture
 (defparameter *logical-h* 100) ;; <-- low res texture
-(defparameter *window-w* 1600) ;; <-- high res final render window
-(defparameter *window-h* 800) ;; <-- high res final render window
+(defparameter *window-w* 850) ;; <-- high res final render window
+(defparameter *window-h* 425) ;; <-- high res final render window
 
 ;; used for the spinning line animation
 (defparameter *angle* 0.0)

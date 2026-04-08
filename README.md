@@ -13,7 +13,7 @@
 
 This is a test to see how we can render low resolution TIC80 fantasy computer style
 graphics at a larger resolution without applying anti-aliasing. The technique is 
-for the (render-test ... ) function to render to a low resolution texture and then
+for the (renderer-with-scaling ... ) function to render to a low resolution texture and then
 render the texture at a higher resolution.
 
 This might be one approach to give Sketch the ability to render out TIC80 style
